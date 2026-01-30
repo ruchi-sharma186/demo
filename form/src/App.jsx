@@ -7,7 +7,7 @@ function App() {
   const submit = async (e) => {
     e.preventDefault();
 
-    await fetch("http://localhost:5000/submit", {
+    await fetch("https://demo-o75f.onrender.com", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, email })
